@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Memory Game</title>
+    <link rel="stylesheet" href="task.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Professional Memory Game</h1>
+        <div class="instructions">
+            <h3>How to Play:</h3>
+            <ul>
+                <li>Flip two cards at a time to find matching pairs</li>
+                <li>Complete the game before time runs out</li>
+                <li>Earn stars based on your performance (fewer moves = more stars)</li>
+                <li>Match all pairs to win!</li>
+            </ul>
+        </div>
+        <div class="game-info">
+            <div class="timer">
+                Time Left
+                <span id="time">05:00</span>
+            </div>
+            <div class="moves">
+                Moves
+                <span id="moves">0</span>
+            </div>
+            <div class="stars">
+                Stars
+                <span id="stars">
+                    <i class="fas fa-star star-icon"></i>
+                    <i class="fas fa-star star-icon"></i>
+                    <i class="fas fa-star star-icon"></i>
+                    <i class="fas fa-star star-icon"></i>
+                    <i class="fas fa-star star-icon"></i>
+                </span>
+            </div>
+        </div>
+        <div class="game-board" id="game-board"></div>
+        <div class="controls">
+            <button id="start-btn">Start Game</button>
+            <button id="reset-btn">Reset Game</button>
+        </div>
+    </div>
+
+    <div class="result-screen" id="result-screen">
+        <div class="result-content">
+            <h2>Game Over!</h2>
+            <div class="result-message" id="result-message"></div>
+            <div class="celebrate" id="celebrate"></div>
+            <div class="result-stars" id="result-stars"></div>
+            <div class="result-message">With <span id="result-moves"></span> Moves</div>
+            <button id="play-again">Play Again</button>
+        </div>
+    </div>
+
+    <script src="task.js"></script>
+</body>
+</html>
